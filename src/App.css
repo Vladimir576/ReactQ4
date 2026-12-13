@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  color: #1f2937;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 0 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.app-header-icon {
+  color: #0866c6;
+  font-size: 27px;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 0 15px;
+  }
+
+  .app-header h1 {
+    font-size: 18px;
+  }
+}
+
+.error-test-container {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px 30px;
+}
+
+.error-test-button {
+  padding: 9px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #64748b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.error-test-button:hover {
+  background-color: #f1f5f9;
+}
+
+.retry-button {
+  padding: 9px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #64748b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.retry-button:hover {
+  background-color: #f1f5f9;
+}

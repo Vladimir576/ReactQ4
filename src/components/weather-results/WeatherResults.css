@@ -1,0 +1,96 @@
+.weather-results-card {
+  width: 90%;
+  padding: 24px;
+  margin-bottom: 40px;
+  background-color: #ffffff;
+  border: 1px solid #cbdbea;
+  border-radius: 13px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.weather-results-header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.weather-results-badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 20px;
+  background-color: #e5efff;
+  color: #0755a5;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.weather-results-header h2 {
+  margin: 9px 0 0;
+  color: #1f2937;
+  font-size: 22px;
+}
+
+.weather-results-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 16px;
+}
+
+.weather-results-description {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.weather-results-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 9px;
+  background-color: #f1f5f9;
+  color: #0866c6;
+  font-size: 28px;
+}
+
+.weather-results-temperature {
+  color: #1f2937;
+  font-size: 36px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.weather-save-button {
+  padding: 12px 19px;
+  border: none;
+  border-radius: 9px;
+  background-color: #0866c6;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.weather-save-button:hover {
+  background-color: #0755a5;
+}
+
+@media (max-width: 600px) {
+  .weather-results-content {
+    flex-wrap: wrap;
+  }
+
+  .weather-results-description {
+    flex-basis: 100%;
+  }
+
+  .weather-results-temperature {
+    font-size: 30px;
+  }
+}
