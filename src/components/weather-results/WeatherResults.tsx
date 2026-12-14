@@ -1,5 +1,6 @@
 import { type WeatherData } from '../../types/types';
 import './WeatherResults.css';
+import getWeatherDescription from '../../utils/getWeatherDescription';
 
 interface WeatherResultsProps {
   weather: WeatherData | null;
@@ -21,7 +22,7 @@ export default function WeatherResults({ weather, onSave }: WeatherResultsProps)
       <div className="weather-results-content">
         <div className="weather-results-description">
           <span className="weather-results-icon">☀</span>
-          <span>Weather code: {weather.weatherCode}</span>
+          <span>{getWeatherDescription(weather.weatherCode)}</span>
         </div>
 
         <div className="weather-results-temperature">{weather.temperature}°</div>

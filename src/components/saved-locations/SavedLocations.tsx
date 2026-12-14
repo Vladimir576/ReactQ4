@@ -1,6 +1,6 @@
 import { type SavedLocation } from '../../types/types';
 import './SavedLocations.css';
-
+import getWeatherDescription from '../../utils/getWeatherDescription';
 interface SavedLocationsProps {
   locations: SavedLocation[];
   onRemove: (id: string) => void;
@@ -53,7 +53,7 @@ export default function SavedLocations({ locations, onRemove, onRefresh }: Saved
                     {location.error
                       ? location.error
                       : location.weather
-                        ? `Weather code: ${location.weather.code}`
+                        ? `${getWeatherDescription(location.weather.code)}`
                         : 'No weather data'}
                   </div>
                 </div>

@@ -29,7 +29,7 @@ describe('SavedLocations', () => {
 
     expect(screen.getByText('Astana')).toBeInTheDocument();
     expect(screen.getByText('Updated')).toBeInTheDocument();
-    expect(screen.getByText('Weather code: 1')).toBeInTheDocument();
+    expect(screen.getByText('Mainly clear')).toBeInTheDocument();
     expect(screen.getByText('20°C')).toBeInTheDocument();
   });
 

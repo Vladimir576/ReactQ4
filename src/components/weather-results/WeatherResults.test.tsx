@@ -25,7 +25,7 @@ describe('WeatherResults', () => {
 
     expect(screen.getByRole('heading', { name: 'Astana' })).toBeTruthy();
 
-    expect(screen.getByText('Weather code: 1')).toBeTruthy();
+    expect(screen.getByText('Mainly clear')).toBeTruthy();
 
     expect(screen.getByText('18°')).toBeTruthy();
 
