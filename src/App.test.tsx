@@ -1,11 +1,29 @@
+import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { App } from './App';
 
-// Smoke test — proves the Vitest + RTL + jsdom + jest-dom setup works.
-// Replace / expand with real behavior tests as you build the app (see TASK.md, Feature 8).
+vi.mock('./components/weather-dashboard/WeatherDashboard', () => ({
+  default: () => <div>Weather Dashboard</div>,
+}));
+
+vi.mock('./components/error-boundary/ErrorTest', () => ({
+  default: () => <button>Trigger error</button>,
+}));
+
 describe('App', () => {
-  it('renders the starting heading', () => {
+  it('renders WeatherDashboard and ErrorTest inside the application', () => {
     render(<App />);
-    expect(screen.getByRole('heading', { name: /weather dashboard/iu })).toBeInTheDocument();
+
+    expect(
+      screen.getByRole('heading', {
+        name: 'Weather Dashboard',
+        level: 1,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('button', {
+        name: 'Trigger error',
+      }),
+    ).toBeInTheDocument();
   });
 });

@@ -1,0 +1,62 @@
+.dashboard-section {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.dashboard-heading {
+  margin-bottom: 34px;
+}
+
+.dashboard-heading h2 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dashboard-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.dashboard-message {
+  margin: 0 0 24px;
+  padding: 14px 18px;
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+  background-color: #eff6ff;
+  color: #0755a5;
+  font-size: 14px;
+}
+
+.dashboard-error {
+  margin-bottom: 24px;
+  padding: 14px 18px;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .dashboard-section {
+    padding: 24px 15px 40px;
+  }
+
+  .dashboard-heading {
+    margin-bottom: 24px;
+  }
+
+  .dashboard-heading h2 {
+    font-size: 24px;
+  }
+
+  .dashboard-heading p {
+    font-size: 14px;
+  }
+}
