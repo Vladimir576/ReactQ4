@@ -28,7 +28,7 @@ if (!rootElement) {
 
 createRoot(rootElement).render(
   <StrictMode>
-    <BrowserRouter>
+   <BrowserRouter basename="/ReactQ4">
       <App />
     </BrowserRouter>
   </StrictMode>,
