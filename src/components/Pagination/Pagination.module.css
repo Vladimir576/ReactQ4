@@ -1,0 +1,26 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 18px;
+  font-size: 12px;
+}
+
+.pagination span {
+  color: var(--muted);
+}
+
+.pagination button {
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.pagination button:disabled {
+  color: #aab2ac;
+  cursor: default;
+}

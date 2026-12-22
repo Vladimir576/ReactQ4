@@ -1,0 +1,34 @@
+.panel {
+  min-height: 270px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 19px 20px 12px;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.heading span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.list {
+  padding: 0 10px 10px;
+}
+
+.notice,
+.empty {
+  padding: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}

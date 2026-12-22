@@ -12,17 +12,30 @@
  * Integrity is checked by scripts/verify-harness.mjs (pre-commit, pre-push, CI).
  * ===================== /AI-COACH-RULES =====================
  */
+
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { App } from './App.tsx';
+import { BrowserRouter } from 'react-router-dom';
+
+import {App} from './App'
+import './styles/global.css';
 
 const rootElement = document.querySelector('#root');
+
 if (!rootElement) {
   throw new Error('Root element #root was not found in index.html');
 }
 
 createRoot(rootElement).render(
   <StrictMode>
-    <App />
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
   </StrictMode>,
 );
+
+
+
+
+
+

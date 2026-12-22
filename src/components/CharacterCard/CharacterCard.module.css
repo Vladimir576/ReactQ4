@@ -1,0 +1,39 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 150ms ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  background: #f2f6f1;
+}
+
+.card img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.copy {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+}
+
+.copy strong {
+  font-size: 14px;
+}
+
+.copy span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.arrow {
+  color: #9ba59d;
+}
